@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日本語練習 · 2026-12-11</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#e8e8f0;font:12px/1.5 "Hiragino Sans","MS PGothic","MS Gothic",Arial,sans-serif;color:#333;}
+a{color:#0000cc;text-decoration:none;}
+#hd{background:#fff;border-bottom:3px solid #cc0000;padding:4px 10px;}
+#hd-in{display:flex;align-items:center;justify-content:space-between;}
+#logo{font-size:15px;font-weight:bold;color:#cc0000;}
+#logo span{color:#333;font-weight:normal;font-size:13px;}
+#hd-r{font-size:11px;color:#666;}
+#nav{background:#eeeef8;border-bottom:1px solid #aaaacc;padding:0 10px;line-height:1;}
+#nav a{display:inline-block;padding:4px 10px;font-size:12px;color:#0000cc;border:1px solid transparent;border-bottom:none;margin-bottom:-1px;position:relative;background:transparent;text-decoration:none;}
+#nav a.on{background:#fff;border-color:#aaaacc #aaaacc #fff;color:#333;font-weight:bold;}
+#nav a:hover{background:#f5f5ff;border-color:#aaaacc;color:#333;}
+#wrap{max-width:760px;margin:6px auto;padding:0 6px;}
+.box{background:#fff;border:1px solid #aaaacc;margin-bottom:6px;overflow:hidden;}
+.bh{background:linear-gradient(180deg,#d8e8f8 0%,#b8ccec 100%);border-bottom:1px solid #aaaacc;padding:3px 8px;font-size:12px;font-weight:bold;color:#333;line-height:1.6;}
+.bh .sub{float:right;font-size:10px;font-weight:normal;color:#555;line-height:1.9;}
+.text-area{padding:14px 16px;font-size:18px;line-height:2.8;font-family:"Hiragino Sans","Meiryo","Yu Gothic",sans-serif;}
+.gnote{padding:4px 10px 6px;font-size:11px;color:#666;background:#f7f7fd;border-top:1px solid #e0e0ee;}
+ruby rt{font-size:.45em;color:#888;}
+button.w{display:inline;background:none;border:none;border-bottom:1px dotted #0000cc;color:#0000cc;font:inherit;font-size:1em;padding:0;margin:0;cursor:pointer;line-height:inherit;-webkit-tap-highlight-color:rgba(0,0,204,.15);}
+button.w:hover{color:#cc0000;border-bottom-color:#cc0000;}
+button.w.on{color:#cc0000;border-bottom-color:#cc0000;}
+#tip{display:none;position:fixed;background:#ffff99;color:#333;padding:5px 10px;font-size:11px;font-family:Arial,sans-serif;z-index:9999;white-space:nowrap;border:1px solid #cccc00;box-shadow:2px 2px 4px rgba(0,0,0,.25);pointer-events:none;line-height:1.5;}
+#tip.on{display:block;}
+#tip::after{content:'';position:absolute;left:var(--ax,50%);transform:translateX(-50%);border:5px solid transparent;}
+#tip.up::after{bottom:100%;border-bottom-color:#cccc00;}
+#tip.dn::after{top:100%;border-top-color:#cccc00;}
+.ktable{width:100%;border-collapse:collapse;font-size:12px;margin-top:0;}
+.ktable th{background:#eeeef8;padding:4px 8px;text-align:left;border:1px solid #aaaacc;font-weight:bold;color:#333;}
+.ktable td{padding:4px 8px;border:1px solid #e0e0ee;}
+.ktable td:first-child{font-size:15px;font-family:"Hiragino Sans","Meiryo",sans-serif;width:2.5em;}
+.ktable tr:nth-child(even) td{background:#f7f7fd;}
+.quiz-bar{padding:5px 10px;background:#fff3cc;border-top:1px solid #cccc00;font-size:12px;display:flex;align-items:center;gap:10px;}
+.quiz-btn{padding:2px 10px;background:#eeeef8;border:1px solid #aaaacc;color:#0000cc;font-size:12px;cursor:pointer;font-family:inherit;}
+.quiz-btn:hover{background:#d8e8f8;}
+.tadoku-intro{padding:10px 12px 4px;font-size:13px;line-height:1.55;}
+.tadoku-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:8px 12px 12px;}
+.tadoku-card{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:12px;background:#f7f7fd;border:1px solid #d9d9eb;border-radius:3px;min-width:0;}
+.tadoku-card strong{font-size:15px;line-height:1.5;overflow-wrap:anywhere;}
+.tadoku-card a{font-size:13px;font-weight:bold;}
+.tadoku-level{font-size:11px;color:#555;}
+.tadoku-credit{padding:0 12px 12px;color:#666;font-size:11px;line-height:1.5;}
+@media(max-width:520px){.tadoku-grid{grid-template-columns:1fr;}}
+footer{text-align:center;font-size:11px;color:#888;padding:5px;border-top:1px solid #ccc;background:#f0f0f8;margin-top:2px;}
+</style>
+</head>
+<body>
+<div id="hd"><div id="hd-in"><div id="logo">日本語練習<span> · ダブリン</span></div><div id="hd-r">2026-12-11</div></div></div>
+<div id="nav"><a href="#t1" class="on">第1テキスト</a><a href="#t2">第2テキスト</a><a href="#t3">第3テキスト</a><a href="#tadoku-picks">Tadoku N5/N4</a><a href="#vocab">語彙</a></div>
+<div id="wrap">
+<div class="box" id="t1"><div class="bh">① ベルの音を残す<span class="sub">文法: 〜つもり ／ 〜のに ／ 〜ておく</span></div>
+<div class="text-area"><p><ruby>自転車<rt>じてんしゃ</rt></ruby>の<button class="w" data-en="repair"><ruby>修理<rt>しゅうり</rt></ruby></button>をする<ruby>店<rt>みせ</rt></ruby>に、<ruby>古<rt>ふる</rt></ruby>いベルを<ruby>持<rt>も</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>が<ruby>来<rt>き</rt></ruby>ました。「<ruby>道<rt>みち</rt></ruby>で<button class="w" data-en="to ring"><ruby>鳴らす<rt>ならす</rt></ruby></button>つもりなのに、もう<ruby>音<rt>おと</rt></ruby>が<ruby>出<rt>で</rt></ruby>ないんです」と<ruby>言<rt>い</rt></ruby>います。<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しいベルを<button class="w" data-en="recommended"><ruby>勧めました<rt>すすめました</rt></ruby></button>が、<ruby>客<rt>きゃく</rt></ruby>は<ruby>首<rt>くび</rt></ruby>を<ruby>横<rt>よこ</rt></ruby>に<ruby>振<rt>ふ</rt></ruby>りました。「この<ruby>音<rt>おと</rt></ruby>を、<ruby>子<rt>こ</rt></ruby>どものころから<ruby>聞<rt>き</rt></ruby>いているので」。そこで<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、ベルの<ruby>中<rt>なか</rt></ruby>を<button class="w" data-en="opened"><ruby>開けて<rt>あけて</rt></ruby></button>みました。<ruby>小<rt>ちい</rt></ruby>さな<button class="w" data-en="part"><ruby>部品<rt>ぶひん</rt></ruby></button>が<ruby>外<rt>はず</rt></ruby>れていただけでした。</p>
+<p><ruby>部品<rt>ぶひん</rt></ruby>を<ruby>元<rt>もと</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>し、<ruby>次<rt>つぎ</rt></ruby>に<ruby>外<rt>はず</rt></ruby>れないように<button class="w" data-en="secured it in advance"><ruby>留めておきました<rt>とめておきました</rt></ruby></button>。<ruby>客<rt>きゃく</rt></ruby>がベルを<ruby>鳴<rt>な</rt></ruby>らすと、<ruby>思<rt>おも</rt></ruby>ったより<button class="w" data-en="high-pitched"><ruby>高い<rt>たかい</rt></ruby></button>音が<ruby>店<rt>みせ</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がりました。「<ruby>前<rt>まえ</rt></ruby>はもっと<ruby>低<rt>ひく</rt></ruby>い<ruby>音<rt>おと</rt></ruby>だったかな」と<ruby>客<rt>きゃく</rt></ruby>が<ruby>笑<rt>わら</rt></ruby>います。<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>回<rt>まわ</rt></ruby>して、<ruby>音<rt>おと</rt></ruby>を<button class="w" data-en="checked"><ruby>確かめました<rt>たしかめました</rt></ruby></button>。<ruby>二度目<rt>にどめ</rt></ruby>の<ruby>音<rt>おと</rt></ruby>で、<ruby>客<rt>きゃく</rt></ruby>は「あ、これです」と<ruby>言<rt>い</rt></ruby>いました。<ruby>店<rt>みせ</rt></ruby>を<ruby>出<rt>で</rt></ruby>るとき、ベルは<ruby>一度<rt>いちど</rt></ruby>だけ<ruby>鳴<rt>な</rt></ruby>り、<ruby>通<rt>とお</rt></ruby>りの<ruby>向<rt>む</rt></ruby>こうまで<ruby>聞<rt>き</rt></ruby>こえました。</p></div>
+<div class="gnote">〜つもり expresses an intention; 〜のに contrasts expectation and reality; 〜ておく prepares something for later.</div>
+<div class="quiz-bar">単語をクリックして英語を確認 · <button class="quiz-btn">クイズ開始</button></div>
+<table class="ktable"><tr><th>漢字</th><th>読み</th><th>意味</th></tr><tr><td>修</td><td>シュウ</td><td>repair</td></tr><tr><td>理</td><td>リ</td><td>reason; manage</td></tr><tr><td>部</td><td>ブ</td><td>part</td></tr><tr><td>確</td><td>カク</td><td>certain</td></tr></table></div>
+<div class="box" id="t2"><div class="bh">② 明るくなってから<span class="sub">文法: 〜とき ／ 〜によって ／ 〜ことになる</span></div>
+<div class="text-area"><p><ruby>映画<rt>えいが</rt></ruby>が<ruby>終<rt>お</rt></ruby>わっても、<ruby>小<rt>ちい</rt></ruby>さな<ruby>映画館<rt>えいがかん</rt></ruby>の<ruby>席<rt>せき</rt></ruby>に<ruby>二人<rt>ふたり</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>っていました。<ruby>一人<rt>ひとり</rt></ruby>は「<ruby>最後<rt>さいご</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、どうして<button class="w" data-en="smiled"><ruby>笑った<rt>わらった</rt></ruby></button>のかな」と<ruby>聞<rt>き</rt></ruby>きました。もう<ruby>一人<rt>ひとり</rt></ruby>は、<ruby>別<rt>わか</rt></ruby>れた<ruby>友達<rt>ともだち</rt></ruby>とまた<ruby>会<rt>あ</rt></ruby>えたからだと<button class="w" data-en="thought"><ruby>考えました<rt>かんがえました</rt></ruby></button>。でも<ruby>先<rt>さき</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>には、<ruby>一人<rt>ひとり</rt></ruby>で<ruby>歩<rt>ある</rt></ruby>けるようになった<ruby>顔<rt>かお</rt></ruby>に<ruby>見<rt>み</rt></ruby>えました。<ruby>同<rt>おな</rt></ruby>じ<button class="w" data-en="scene"><ruby>場面<rt>ばめん</rt></ruby></button>でも、<ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>によって<button class="w" data-en="meaning"><ruby>意味<rt>いみ</rt></ruby></button>が<ruby>変<rt>か</rt></ruby>わるのです。<ruby>二人<rt>ふたり</rt></ruby>は<button class="w" data-en="answer"><ruby>答え<rt>こたえ</rt></ruby></button>を<ruby>決<rt>き</rt></ruby>めないまま、<ruby>席<rt>せき</rt></ruby>に<ruby>座<rt>すわ</rt></ruby>っていました。</p>
+<p>やがて<ruby>部屋<rt>へや</rt></ruby>の<ruby>明<rt>あ</rt></ruby>かりが<button class="w" data-en="lit up">ついた</button>とき、<ruby>二人<rt>ふたり</rt></ruby>は<ruby>後<rt>うし</rt></ruby>ろの<ruby>席<rt>せき</rt></ruby>を<ruby>見<rt>み</rt></ruby>ました。そこには、<ruby>映画<rt>えいが</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>ずっと<ruby>静<rt>しず</rt></ruby>かに<ruby>座<rt>すわ</rt></ruby>っていた<ruby>人<rt>ひと</rt></ruby>がいました。その<ruby>人<rt>ひと</rt></ruby>は「<ruby>私<rt>わたし</rt></ruby>はあの<ruby>顔<rt>かお</rt></ruby>が<button class="w" data-en="a little"><ruby>少し<rt>すこし</rt></ruby></button><ruby>怖<rt>こわ</rt></ruby>かった」と<ruby>言<rt>い</rt></ruby>いました。<ruby>三人<rt>さんにん</rt></ruby>とも<ruby>違<rt>ちが</rt></ruby>う<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>たようで、<ruby>少<rt>すこ</rt></ruby>し<ruby>笑<rt>わら</rt></ruby>いました。<ruby>外<rt>そと</rt></ruby>に<ruby>出<rt>で</rt></ruby>ると、<ruby>次<rt>つぎ</rt></ruby>の<button class="w" data-en="screening"><ruby>上映<rt>じょうえい</rt></ruby></button>を<ruby>待<rt>ま</rt></ruby>つ<ruby>人<rt>ひと</rt></ruby>たちが<ruby>並<rt>なら</rt></ruby>んでいました。<ruby>三人<rt>さんにん</rt></ruby>は<ruby>話<rt>はな</rt></ruby>の<ruby>続<rt>つづ</rt></ruby>きを<ruby>近<rt>ちか</rt></ruby>くの<ruby>広場<rt>ひろば</rt></ruby>ですることになりました。</p></div>
+<div class="gnote">〜とき marks a point in time; 〜によって means “depending on”; 〜ことになる describes a result that comes about.</div>
+<div class="quiz-bar">単語をクリックして英語を確認 · <button class="quiz-btn">クイズ開始</button></div>
+<table class="ktable"><tr><th>漢字</th><th>読み</th><th>意味</th></tr><tr><td>映</td><td>エイ</td><td>reflect; project</td></tr><tr><td>画</td><td>ガ</td><td>picture</td></tr><tr><td>意</td><td>イ</td><td>meaning; thought</td></tr><tr><td>違</td><td>ちがう</td><td>differ</td></tr></table></div>
+<div class="box" id="t3"><div class="bh">③ プールの青い線<span class="sub">文法: 〜たら ／ 〜ので ／ 〜ようになる</span></div>
+<div class="text-area"><p><ruby>水泳<rt>すいえい</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>は、<ruby>初<rt>はじ</rt></ruby>めて<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>にプールの<ruby>底<rt>そこ</rt></ruby>にある<ruby>青<rt>あお</rt></ruby>い<ruby>線<rt>せん</rt></ruby>を<ruby>見<rt>み</rt></ruby>せました。「あの<ruby>線<rt>せん</rt></ruby>を<ruby>見<rt>み</rt></ruby>て<ruby>泳<rt>およ</rt></ruby>いだら、まっすぐ<ruby>進<rt>すす</rt></ruby>めますよ」と<ruby>教<rt>おし</rt></ruby>えます。<ruby>生徒<rt>せいと</rt></ruby>は<ruby>水<rt>みず</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りましたが、<ruby>途中<rt>とちゅう</rt></ruby>で<button class="w" data-en="breath"><ruby>息<rt>いき</rt></ruby></button>が<ruby>苦<rt>くる</rt></ruby>しくなりました。<ruby>顔<rt>かお</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げると、<ruby>線<rt>せん</rt></ruby>がどこにあるか<ruby>分<rt>わ</rt></ruby>からなくなりました。<ruby>先生<rt>せんせい</rt></ruby>は<button class="w" data-en="without rushing"><ruby>急がず<rt>いそがず</rt></ruby></button>、<ruby>立<rt>た</rt></ruby>てるところまで<ruby>戻<rt>もど</rt></ruby>るように<ruby>言<rt>い</rt></ruby>いました。<ruby>生徒<rt>せいと</rt></ruby>は<ruby>足<rt>あし</rt></ruby>を<ruby>床<rt>ゆか</rt></ruby>につけて、<button class="w" data-en="deeply"><ruby>深く<rt>ふかく</rt></ruby></button><ruby>息<rt>いき</rt></ruby>をしました。</p>
+<p>「<ruby>線<rt>せん</rt></ruby>は<ruby>逃<rt>に</rt></ruby>げないので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>短<rt>みじか</rt></ruby>い<ruby>所<rt>ところ</rt></ruby>まででいいですよ」。<ruby>二人<rt>ふたり</rt></ruby>は<button class="w" data-en="wall"><ruby>壁<rt>かべ</rt></ruby></button>のそばから、<ruby>三<rt>みっ</rt></ruby>つ<ruby>先<rt>さき</rt></ruby>の<button class="w" data-en="marker"><ruby>印<rt>しるし</rt></ruby></button>を<button class="w" data-en="goal"><ruby>目標<rt>もくひょう</rt></ruby></button>にしました。<ruby>生徒<rt>せいと</rt></ruby>は<ruby>水<rt>みず</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<button class="w" data-en="slowly">ゆっくり</button><ruby>息<rt>いき</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しながら、<ruby>体<rt>からだ</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かしました。<ruby>印<rt>しるし</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたら、<ruby>思<rt>おも</rt></ruby>ったより<ruby>壁<rt>かべ</rt></ruby>が<ruby>遠<rt>とお</rt></ruby>く<ruby>見<rt>み</rt></ruby>えました。<ruby>一度<rt>いちど</rt></ruby>もまっすぐ<ruby>進<rt>すす</rt></ruby>めなかった<ruby>人<rt>ひと</rt></ruby>が、<ruby>短<rt>みじか</rt></ruby>い<ruby>距離<rt>きょり</rt></ruby>なら<ruby>進<rt>すす</rt></ruby>めるようになりました。<ruby>帰<rt>かえ</rt></ruby>りぎわ、<ruby>生徒<rt>せいと</rt></ruby>は<ruby>線<rt>せん</rt></ruby>よりも、<ruby>自分<rt>じぶん</rt></ruby>の<button class="w" data-en="breathing"><ruby>呼吸<rt>こきゅう</rt></ruby></button>を<ruby>覚<rt>おぼ</rt></ruby>えていました。</p></div>
+<div class="gnote">〜たら introduces a condition or discovery; 〜ので gives a reason; 〜ようになる marks a change over time.</div>
+<div class="quiz-bar">単語をクリックして英語を確認 · <button class="quiz-btn">クイズ開始</button></div>
+<table class="ktable"><tr><th>漢字</th><th>読み</th><th>意味</th></tr><tr><td>泳</td><td>およぐ</td><td>swim</td></tr><tr><td>息</td><td>いき</td><td>breath</td></tr><tr><td>印</td><td>しるし</td><td>mark</td></tr><tr><td>吸</td><td>キュウ</td><td>inhale</td></tr></table></div>
+<section class="box" id="tadoku-picks"><div class="bh">Tadoku · 今日の読みもの <span class="sub">Free graded readers</span></div><div class="tadoku-intro">Two real Japanese books alongside today’s practice texts. Pick either one; skip difficult words and change books if it feels too hard.</div><div class="tadoku-grid"><div class="tadoku-card" data-level="1"><span class="tadoku-level">N5 · Tadoku Level 1</span><strong>三まいのおふだ</strong><a href="https://tadoku.org/japanese/book/47818/" target="_blank" rel="noopener noreferrer" aria-label="Read 三まいのおふだ on Tadoku (opens in new tab)">Read on Tadoku ↗</a></div><div class="tadoku-card" data-level="2"><span class="tadoku-level">N4 · Tadoku Level 2</span><strong>キャラメルとあめ玉</strong><a href="https://tadoku.org/japanese/book/43311/" target="_blank" rel="noopener noreferrer" aria-label="Read キャラメルとあめ玉 on Tadoku (opens in new tab)">Read on Tadoku ↗</a></div></div><p class="tadoku-credit">Books by <a href="https://tadoku.org/japanese/en/" target="_blank" rel="noopener noreferrer">NPO多言語多読</a>. Read on Tadoku; books are not hosted here. Levels 1/2 correspond approximately to JLPT N5/N4.</p></section>
+</div>
+<div id="tip"></div>
+<script>
+var tip=document.getElementById('tip'),active=null;
+function pos(el){
+  var r=el.getBoundingClientRect(),vw=window.innerWidth;
+  var tw=Math.min(300,vw*.9);
+  tip.style.maxWidth=tw+'px';
+  var cx=r.left+r.width/2;
+  var left=Math.max(8,Math.min(cx-tw/2,vw-tw-8));
+  tip.style.left=left+'px';
+  var ax=Math.max(12,Math.min(cx-left,tw-12));
+  tip.style.setProperty('--ax',ax+'px');
+  var th=tip.offsetHeight||30;
+  if(r.top>=th+12){tip.style.top=(r.top-th-8)+'px';tip.className='on dn';}
+  else{tip.style.top=(r.bottom+8)+'px';tip.className='on up';}
+}
+function show(el){
+  if(active)active.classList.remove('on');
+  active=el;el.classList.add('on');
+  tip.textContent=el.getAttribute('data-en');
+  tip.classList.add('on');pos(el);
+}
+function hide(){if(active){active.classList.remove('on');active=null;}tip.className='';}
+document.querySelectorAll('button.w').forEach(function(el){
+  el.addEventListener('click',function(e){e.stopPropagation();active===this?hide():show(this);});
+});
+document.addEventListener('click',hide);
+window.addEventListener('scroll',function(){if(active)pos(active);},{passive:true});
+window.addEventListener('resize',function(){if(active)pos(active);},{passive:true});
+
+// Quiz mode
+var quizMode=false;
+document.querySelectorAll('.quiz-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    quizMode=!quizMode;
+    document.querySelectorAll('button.w').forEach(function(el){
+      el.style.borderBottomStyle=quizMode?'solid':'dotted';
+      el.style.color=quizMode?'#333':'#0000cc';
+    });
+    document.querySelectorAll('.quiz-btn').forEach(function(b){
+      b.textContent=quizMode?'クイズ終了':'クイズ開始';
+      b.style.background=quizMode?'#ffe0e0':'#eeeef8';
+    });
+    if(quizMode)hide();
+  });
+});
+</script>
+<footer>日本語練習 · ダブリン ｜ デイリー練習</footer>
+</body>
+</html>
