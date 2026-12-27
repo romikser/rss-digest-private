@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日本語練習 · 2026-12-27</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#e8e8f0;font:12px/1.5 "Hiragino Sans","MS PGothic","MS Gothic",Arial,sans-serif;color:#333;}
+a{color:#0000cc;text-decoration:none;}
+#hd{background:#fff;border-bottom:3px solid #cc0000;padding:4px 10px;}
+#hd-in{display:flex;align-items:center;justify-content:space-between;}
+#logo{font-size:15px;font-weight:bold;color:#cc0000;}
+#logo span{color:#333;font-weight:normal;font-size:13px;}
+#hd-r{font-size:11px;color:#666;}
+#nav{background:#eeeef8;border-bottom:1px solid #aaaacc;padding:0 10px;line-height:1;}
+#nav a{display:inline-block;padding:4px 10px;font-size:12px;color:#0000cc;border:1px solid transparent;border-bottom:none;margin-bottom:-1px;position:relative;background:transparent;text-decoration:none;}
+#nav a.on{background:#fff;border-color:#aaaacc #aaaacc #fff;color:#333;font-weight:bold;}
+#nav a:hover{background:#f5f5ff;border-color:#aaaacc;color:#333;}
+#wrap{max-width:760px;margin:6px auto;padding:0 6px;}
+.box{background:#fff;border:1px solid #aaaacc;margin-bottom:6px;overflow:hidden;}
+.bh{background:linear-gradient(180deg,#d8e8f8 0%,#b8ccec 100%);border-bottom:1px solid #aaaacc;padding:3px 8px;font-size:12px;font-weight:bold;color:#333;line-height:1.6;}
+.bh .sub{float:right;font-size:10px;font-weight:normal;color:#555;line-height:1.9;}
+.text-area{padding:14px 16px;font-size:18px;line-height:2.8;font-family:"Hiragino Sans","Meiryo","Yu Gothic",sans-serif;}
+.gnote{padding:4px 10px 6px;font-size:11px;color:#666;background:#f7f7fd;border-top:1px solid #e0e0ee;}
+ruby rt{font-size:.45em;color:#888;}
+button.w{display:inline;background:none;border:none;border-bottom:1px dotted #0000cc;color:#0000cc;font:inherit;font-size:1em;padding:0;margin:0;cursor:pointer;line-height:inherit;-webkit-tap-highlight-color:rgba(0,0,204,.15);}
+button.w:hover{color:#cc0000;border-bottom-color:#cc0000;}
+button.w.on{color:#cc0000;border-bottom-color:#cc0000;}
+#tip{display:none;position:fixed;background:#ffff99;color:#333;padding:5px 10px;font-size:11px;font-family:Arial,sans-serif;z-index:9999;white-space:nowrap;border:1px solid #cccc00;box-shadow:2px 2px 4px rgba(0,0,0,.25);pointer-events:none;line-height:1.5;}
+#tip.on{display:block;}
+#tip::after{content:'';position:absolute;left:var(--ax,50%);transform:translateX(-50%);border:5px solid transparent;}
+#tip.up::after{bottom:100%;border-bottom-color:#cccc00;}
+#tip.dn::after{top:100%;border-top-color:#cccc00;}
+.ktable{width:100%;border-collapse:collapse;font-size:12px;margin-top:0;}
+.ktable th{background:#eeeef8;padding:4px 8px;text-align:left;border:1px solid #aaaacc;font-weight:bold;color:#333;}
+.ktable td{padding:4px 8px;border:1px solid #e0e0ee;}
+.ktable td:first-child{font-size:15px;font-family:"Hiragino Sans","Meiryo",sans-serif;width:2.5em;}
+.ktable tr:nth-child(even) td{background:#f7f7fd;}
+.quiz-bar{padding:5px 10px;background:#fff3cc;border-top:1px solid #cccc00;font-size:12px;display:flex;align-items:center;gap:10px;}
+.quiz-btn{padding:2px 10px;background:#eeeef8;border:1px solid #aaaacc;color:#0000cc;font-size:12px;cursor:pointer;font-family:inherit;}
+.quiz-btn:hover{background:#d8e8f8;}
+.tadoku-intro{padding:10px 12px 4px;font-size:13px;line-height:1.55;}
+.tadoku-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:8px 12px 12px;}
+.tadoku-card{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:12px;background:#f7f7fd;border:1px solid #d9d9eb;border-radius:3px;min-width:0;}
+.tadoku-card strong{font-size:15px;line-height:1.5;overflow-wrap:anywhere;}
+.tadoku-card a{font-size:13px;font-weight:bold;}
+.tadoku-level{font-size:11px;color:#555;}
+.tadoku-credit{padding:0 12px 12px;color:#666;font-size:11px;line-height:1.5;}
+@media(max-width:520px){.tadoku-grid{grid-template-columns:1fr;}}
+footer{text-align:center;font-size:11px;color:#888;padding:5px;border-top:1px solid #ccc;background:#f0f0f8;margin-top:2px;}
+</style>
+</head>
+<body>
+<div id="hd"><div id="hd-in"><div id="logo">日本語練習<span> · ダブリン</span></div><div id="hd-r">2026-12-27</div></div></div>
+<div id="nav"><a href="#t1" class="on">第1テキスト</a><a href="#t2">第2テキスト</a><a href="#t3">第3テキスト</a><a href="#tadoku-picks">Tadoku N5/N4</a><a href="#vocab">語彙</a></div>
+<div id="wrap">
+<div class="box" id="t1">
+<div class="bh">① 二十七日のろうそく<span class="sub">文法: 〜らしい ／ 〜ても ／ 〜てくる</span></div>
+<div class="text-area">
+<p>タクの<button class="w" data-en="birthday"><ruby>誕生日<rt>たんじょうび</rt></ruby></button>は<ruby>十二月<rt>じゅうにがつ</rt></ruby><ruby>二十七日<rt>にじゅうしちにち</rt></ruby>です。クリスマスは<ruby>終<rt>お</rt></ruby>わって、お<ruby>正月<rt>しょうがつ</rt></ruby>はまだなので、<ruby>友達<rt>ともだち</rt></ruby>はみんな<button class="w" data-en="looking busy"><ruby>忙<rt>いそが</rt></ruby>しそう</button>です。タクによると、<ruby>毎年<rt>まいとし</rt></ruby>もらうのは、<ruby>安<rt>やす</rt></ruby>くなったサンタのケーキ<button class="w" data-en="apparently; I hear">らしいです</button>。<button class="w" data-en="shy person"><ruby>恥<rt>は</rt></ruby>ずかしがり<ruby>屋<rt>や</rt></ruby></button>のタクは、だれにも<ruby>言<rt>い</rt></ruby>わないで、<button class="w" data-en="neighbourhood"><ruby>近所<rt>きんじょ</rt></ruby></button>のラーメン<ruby>屋<rt>や</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。</p>
+<p><ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>に「<ruby>今日<rt>きょう</rt></ruby>は<ruby>何<rt>なに</rt></ruby>かいい<ruby>日<rt>ひ</rt></ruby>ですか」と<button class="w" data-en="was asked"><ruby>聞<rt>き</rt></ruby>かれました</button>。タクが<ruby>小<rt>ちい</rt></ruby>さい<ruby>声<rt>こえ</rt></ruby>で<button class="w" data-en="even though he answered"><ruby>答<rt>こた</rt></ruby>えても</button>、<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は「そうですか」と<ruby>言<rt>い</rt></ruby>うだけでした。<ruby>台所<rt>だいどころ</rt></ruby>から<ruby>歌<rt>うた</rt></ruby>が<button class="w" data-en="began to be heard"><ruby>聞<rt>き</rt></ruby>こえてきました</button>。<ruby>出<rt>で</rt></ruby>てきたのは、<button class="w" data-en="candle">ろうそく</button>が<ruby>一本<rt>いっぽん</rt></ruby><ruby>立<rt>た</rt></ruby>っている<button class="w" data-en="steamed pork bun"><ruby>肉<rt>にく</rt></ruby>まん</button>でした。ほかの<ruby>客<rt>きゃく</rt></ruby>も<ruby>歌<rt>うた</rt></ruby>に<button class="w" data-en="joining in"><ruby>加<rt>くわ</rt></ruby>わって</button>、タクの<ruby>顔<rt>かお</rt></ruby>は<ruby>赤<rt>あか</rt></ruby>くなりました。</p>
+<p>「ケーキはないけど、これならクリスマスの<button class="w" data-en="leftovers"><ruby>残<rt>のこ</rt></ruby>り</button>じゃないよ」と<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>笑<rt>わら</rt></ruby>いました。タクは<ruby>肉<rt>にく</rt></ruby>まんを<button class="w" data-en="half"><ruby>半分<rt>はんぶん</rt></ruby></button>に<ruby>切<rt>き</rt></ruby>って、となりのおじいさんにあげました。おじいさんはうれしそうに「<button class="w" data-en="actually"><ruby>実<rt>じつ</rt></ruby>は</button>、わしも<ruby>二十七日<rt>にじゅうしちにち</rt></ruby><ruby>生<rt>う</rt></ruby>まれなんだ」と<ruby>言<rt>い</rt></ruby>いました。</p>
+</div>
+<div class="gnote">〜らしい: 聞いた話・「〜そうだ」。 〜ても: 「even if / even though」。 〜てくる: 音や変化がこちらに来る・始まる。 わし: お年寄りの男性などが使う「私」。</div>
+<div class="quiz-bar"><button class="quiz-btn">クイズ開始</button><span>青い言葉の意味を考えてから、タップしてください。</span></div>
+<table class="ktable"><tr><th>漢字</th><th>読み</th><th>意味</th></tr><tr><td>誕</td><td>タン</td><td>birth</td></tr><tr><td>忙</td><td>いそが(しい)</td><td>busy</td></tr><tr><td>恥</td><td>は(ずかしい)</td><td>shame</td></tr><tr><td>加</td><td>くわ(わる)</td><td>join, add</td></tr><tr><td>残</td><td>のこ(る)</td><td>remain</td></tr></table>
+</div>
+<div class="box" id="t2">
+<div class="bh">② すわれない いす<span class="sub">文法: 〜かどうか ／ 〜みたい ／ 〜そうに</span></div>
+<div class="text-area">
+<p><ruby>小<rt>ちい</rt></ruby>さな<button class="w" data-en="art museum"><ruby>美術館<rt>びじゅつかん</rt></ruby></button>の<ruby>白<rt>しろ</rt></ruby>い<ruby>部屋<rt>へや</rt></ruby>に、<ruby>木<rt>き</rt></ruby>のいすが<ruby>一<rt>ひと</rt></ruby>つだけありました。ユイは、これが<button class="w" data-en="whether it is an artwork"><ruby>作品<rt>さくひん</rt></ruby>かどうか</button><ruby>分<rt>わ</rt></ruby>からなくて、じっと<ruby>見<rt>み</rt></ruby>ていました。いすの<ruby>足<rt>あし</rt></ruby>の<ruby>下<rt>した</rt></ruby>には、<ruby>古<rt>ふる</rt></ruby>い<button class="w" data-en="ticket">きっぷ</button>が<button class="w" data-en="was wedged">はさまっていました</button>。</p>
+<p>そこへ<ruby>来<rt>き</rt></ruby>た<ruby>学生<rt>がくせい</rt></ruby>の<ruby>一人<rt>ひとり</rt></ruby>が「<ruby>時間<rt>じかん</rt></ruby>の<ruby>重<rt>おも</rt></ruby>さを<button class="w" data-en="seems to express"><ruby>表<rt>あらわ</rt></ruby>しているみたい</button>」と<ruby>言<rt>い</rt></ruby>うと、もう<ruby>一人<rt>ひとり</rt></ruby>は「きっぷは、<ruby>帰<rt>かえ</rt></ruby>れない<ruby>旅<rt>たび</rt></ruby>だね」と<ruby>答<rt>こた</rt></ruby>えました。<ruby>二人<rt>ふたり</rt></ruby>があまり<button class="w" data-en="serious">まじめ</button>なので、ユイも<ruby>分<rt>わ</rt></ruby>かったように<button class="w" data-en="nodded">うなずきました</button>。いすの<ruby>前<rt>まえ</rt></ruby>には<button class="w" data-en="line; queue"><ruby>列<rt>れつ</rt></ruby></button>までできました。</p>
+<p>そのとき、<button class="w" data-en="staff member"><ruby>係<rt>かかり</rt></ruby>の<ruby>人<rt>ひと</rt></ruby></button>がお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>入<rt>はい</rt></ruby>ってきました。<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は「ああ、<ruby>疲<rt>つか</rt></ruby>れた」と<ruby>言<rt>い</rt></ruby>って、そのいすにすわりました。みんなは<button class="w" data-en="puzzled; thrown off"><ruby>戸惑<rt>とまど</rt></ruby>って</button>、<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>えませんでした。<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は「これは、すわると<button class="w" data-en="to be completed"><ruby>完成<rt>かんせい</rt></ruby>する</button><ruby>作品<rt>さくひん</rt></ruby>なんですよ」と<button class="w" data-en="looking comfortable"><ruby>気持<rt>きも</rt></ruby>ちよさそうに</button><ruby>教<rt>おし</rt></ruby>えました。<ruby>後<rt>うし</rt></ruby>ろのかべを<ruby>見<rt>み</rt></ruby>ると、<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>の<button class="w" data-en="shadow"><ruby>影<rt>かげ</rt></ruby></button>に、<ruby>大<rt>おお</rt></ruby>きな<button class="w" data-en="bird's wings"><ruby>鳥<rt>とり</rt></ruby>の<ruby>羽<rt>はね</rt></ruby></button>がついていました。きっぷは、<button class="w" data-en="not wobble">がたがたしない</button>ように<ruby>入<rt>い</rt></ruby>れただけでした。</p>
+</div>
+<div class="gnote">〜かどうか: 「whether or not」。 〜みたい: 「seems like」（話し言葉）。 〜そうに: 見た様子。「気持ちよさそうに」= looking comfortable。</div>
+<div class="quiz-bar"><button class="quiz-btn">クイズ開始</button><span>青い言葉の意味を考えてから、タップしてください。</span></div>
+<table class="ktable"><tr><th>漢字</th><th>読み</th><th>意味</th></tr><tr><td>術</td><td>ジュツ</td><td>art, technique</td></tr><tr><td>列</td><td>レツ</td><td>line, row</td></tr><tr><td>係</td><td>かかり</td><td>person in charge</td></tr><tr><td>影</td><td>かげ</td><td>shadow</td></tr><tr><td>羽</td><td>はね</td><td>wing, feather</td></tr></table>
+</div>
+<div class="box" id="t3">
+<div class="bh">③ <ruby>抹茶<rt>まっちゃ</rt></ruby>プリン<ruby>実験<rt>じっけん</rt></ruby>ノート<span class="sub">文法: 〜すぎる ／ 〜ようにする ／ 〜{間|あいだ}に</span></div>
+<div class="text-area">
+<p><ruby>一回目<rt>いっかいめ</rt></ruby>。<button class="w" data-en="matcha"><ruby>抹茶<rt>まっちゃ</rt></ruby></button>プリンなんて<button class="w" data-en="a piece of cake; very easy"><ruby>朝飯前<rt>あさめしまえ</rt></ruby></button>だと<ruby>思<rt>おも</rt></ruby>っていた。<button class="w" data-en="milk"><ruby>牛乳<rt>ぎゅうにゅう</rt></ruby></button>を<button class="w" data-en="medium heat"><ruby>中火<rt>ちゅうび</rt></ruby></button>で<button class="w" data-en="heating too much"><ruby>温<rt>あたた</rt></ruby>めすぎて</button>、<ruby>台所<rt>だいどころ</rt></ruby>が<ruby>変<rt>へん</rt></ruby>なにおいになった。<ruby>抹茶<rt>まっちゃ</rt></ruby>はまぜても<button class="w" data-en="still in little balls"><ruby>丸<rt>まる</rt></ruby>いまま</button>、<ruby>緑<rt>みどり</rt></ruby>の<ruby>小<rt>ちい</rt></ruby>さい<ruby>島<rt>しま</rt></ruby>みたいに<button class="w" data-en="was floating"><ruby>浮<rt>う</rt></ruby>いていた</button>。</p>
+<p><ruby>二回目<rt>にかいめ</rt></ruby>。<ruby>先<rt>さき</rt></ruby>に<ruby>抹茶<rt>まっちゃ</rt></ruby>を<ruby>少<rt>すこ</rt></ruby>しのお<ruby>湯<rt>ゆ</rt></ruby>で<button class="w" data-en="made a point of dissolving">とくようにした</button>。<ruby>今度<rt>こんど</rt></ruby>は<ruby>色<rt>いろ</rt></ruby>がきれいだったが、<button class="w" data-en="sugar"><ruby>砂糖<rt>さとう</rt></ruby></button>を<ruby>入<rt>い</rt></ruby>れるのを<ruby>忘<rt>わす</rt></ruby>れて、とても<button class="w" data-en="was bitter"><ruby>苦<rt>にが</rt></ruby>かった</button>。<ruby>同<rt>おな</rt></ruby>じ<ruby>家<rt>いえ</rt></ruby>に<ruby>住<rt>す</rt></ruby>むジョーは<button class="w" data-en="one mouthful"><ruby>一口<rt>ひとくち</rt></ruby></button><ruby>食<rt>た</rt></ruby>べて、<ruby>十秒<rt>じゅうびょう</rt></ruby>ぐらい<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わなかった。</p>
+<p><ruby>三回目<rt>さんかいめ</rt></ruby>。<button class="w" data-en="turning the heat down"><ruby>火<rt>ひ</rt></ruby>を<ruby>弱<rt>よわ</rt></ruby>くして</button>、<ruby>砂糖<rt>さとう</rt></ruby>も<ruby>忘<rt>わす</rt></ruby>れないで<ruby>入<rt>い</rt></ruby>れた。プリンを<button class="w" data-en="letting it cool"><ruby>冷<rt>さ</rt></ruby>まして</button><ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れ、<button class="w" data-en="while it was setting">かたまる<ruby>間<rt>あいだ</rt></ruby>に</button><ruby>少<rt>すこ</rt></ruby>し<ruby>寝<rt>ね</rt></ruby>た。<ruby>起<rt>お</rt></ruby>きると、テーブルに<button class="w" data-en="empty cups"><ruby>空<rt>から</rt></ruby>のコップ</button>が<ruby>四<rt>よっ</rt></ruby>つならんでいた。ジョーのメモには「<button class="w" data-en="experiment"><ruby>実験<rt>じっけん</rt></ruby></button>は<button class="w" data-en="success"><ruby>成功<rt>せいこう</rt></ruby></button>です。<ruby>四回目<rt>よんかいめ</rt></ruby>もよろしく」と<ruby>書<rt>か</rt></ruby>いてあった。</p>
+</div>
+<div class="gnote">〜すぎる: 「too much」。 〜ようにする: 気をつけてそうする。 〜間に: その時間の中で何かをする。</div>
+<div class="quiz-bar"><button class="quiz-btn">クイズ開始</button><span>青い言葉の意味を考えてから、タップしてください。</span></div>
+<table class="ktable"><tr><th>漢字</th><th>読み</th><th>意味</th></tr><tr><td>抹</td><td>マツ</td><td>powder; rub</td></tr><tr><td>乳</td><td>ニュウ</td><td>milk</td></tr><tr><td>浮</td><td>う(く)</td><td>float</td></tr><tr><td>糖</td><td>トウ</td><td>sugar</td></tr><tr><td>功</td><td>コウ</td><td>achievement</td></tr></table>
+</div>
+<section class="box" id="tadoku-picks"><div class="bh">Tadoku · 今日の読みもの <span class="sub">Free graded readers</span></div><div class="tadoku-intro">Two real Japanese books alongside today’s practice texts. Pick either one; skip difficult words and change books if it feels too hard.</div><div class="tadoku-grid"><div class="tadoku-card" data-level="1"><span class="tadoku-level">N5 · Tadoku Level 1</span><strong>がんばっているみなさんへ</strong><a href="https://tadoku.org/japanese/book/8688/" target="_blank" rel="noopener noreferrer" aria-label="Read がんばっているみなさんへ on Tadoku (opens in new tab)">Read on Tadoku ↗</a></div><div class="tadoku-card" data-level="2"><span class="tadoku-level">N4 · Tadoku Level 2</span><strong>王様の耳はロバの耳</strong><a href="https://tadoku.org/japanese/book/48618/" target="_blank" rel="noopener noreferrer" aria-label="Read 王様の耳はロバの耳 on Tadoku (opens in new tab)">Read on Tadoku ↗</a></div></div><p class="tadoku-credit">Books by <a href="https://tadoku.org/japanese/en/" target="_blank" rel="noopener noreferrer">NPO多言語多読</a>. Read on Tadoku; books are not hosted here. Levels 1/2 correspond approximately to JLPT N5/N4.</p></section>
+</div>
+<div id="tip"></div>
+<script>
+var tip=document.getElementById('tip'),active=null;
+function pos(el){
+  var r=el.getBoundingClientRect(),vw=window.innerWidth;
+  var tw=Math.min(300,vw*.9);
+  tip.style.maxWidth=tw+'px';
+  var cx=r.left+r.width/2;
+  var left=Math.max(8,Math.min(cx-tw/2,vw-tw-8));
+  tip.style.left=left+'px';
+  var ax=Math.max(12,Math.min(cx-left,tw-12));
+  tip.style.setProperty('--ax',ax+'px');
+  var th=tip.offsetHeight||30;
+  if(r.top>=th+12){tip.style.top=(r.top-th-8)+'px';tip.className='on dn';}
+  else{tip.style.top=(r.bottom+8)+'px';tip.className='on up';}
+}
+function show(el){
+  if(active)active.classList.remove('on');
+  active=el;el.classList.add('on');
+  tip.textContent=el.getAttribute('data-en');
+  tip.classList.add('on');pos(el);
+}
+function hide(){if(active){active.classList.remove('on');active=null;}tip.className='';}
+document.querySelectorAll('button.w').forEach(function(el){
+  el.addEventListener('click',function(e){e.stopPropagation();active===this?hide():show(this);});
+});
+document.addEventListener('click',hide);
+window.addEventListener('scroll',function(){if(active)pos(active);},{passive:true});
+window.addEventListener('resize',function(){if(active)pos(active);},{passive:true});
+
+// Quiz mode
+var quizMode=false;
+document.querySelectorAll('.quiz-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    quizMode=!quizMode;
+    document.querySelectorAll('button.w').forEach(function(el){
+      el.style.borderBottomStyle=quizMode?'solid':'dotted';
+      el.style.color=quizMode?'#333':'#0000cc';
+    });
+    document.querySelectorAll('.quiz-btn').forEach(function(b){
+      b.textContent=quizMode?'クイズ終了':'クイズ開始';
+      b.style.background=quizMode?'#ffe0e0':'#eeeef8';
+    });
+    if(quizMode)hide();
+  });
+});
+</script>
+<footer>日本語練習 · ダブリン ｜ デイリー練習</footer>
+</body>
+</html>
